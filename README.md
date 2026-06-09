@@ -19,3 +19,10 @@ brasileiras (3 por macrorregião), com dados da NASA POWER.
 
 ## Fonte dos dados
 NASA POWER (https://power.larc.nasa.gov) — API daily/point, comunidade RE.
+
+## Integrantes:
+
+- Iago Diniz rm: 553776
+- Lucas rm:554070
+- Enzzo Monteiro rm: 552616
+- Rafael Nascimento rm: 553117
